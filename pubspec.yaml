@@ -1,0 +1,7 @@
+name: lab5
+description: Laboratorna robota 5
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: ^3.0.0
